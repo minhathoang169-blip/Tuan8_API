@@ -1,0 +1,19 @@
+@BookApi_HostAddress = http://localhost:9999
+
+GET {{BookApi_HostAddress}}/api/categories
+Accept: application/json
+
+###
+
+GET {{BookApi_HostAddress}}/api/books/search?keyword=Kiem
+Accept: application/json
+
+###
+
+POST {{BookApi_HostAddress}}/api/categories
+Content-Type: application/json
+
+{
+  "name": "Kinh te",
+  "description": "Sach ve kinh doanh va tai chinh."
+}
